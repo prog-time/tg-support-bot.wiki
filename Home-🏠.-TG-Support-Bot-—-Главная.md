@@ -5,6 +5,8 @@ TG Support Bot — это Laravel-сервис для организации п�
 https://github.com/prog-time/tg-support-bot/wiki/🤖-Создание-бота-и-группы-в-Telegram
 2) Настраиваем Docker
 https://github.com/prog-time/tg-support-bot/wiki/🐳-Подключение-и-настройка-проекта.-Версия-с-Docker-Compose.
+3) Подключение ВКонтакте
+https://github.com/prog-time/tg-support-bot/wiki/🔗-Интеграция-с-ВКонтакте-(Callback-API)
 
 ## 📌 Основные возможности
 * 🧵 Создание топиков в Telegram-группе для каждого клиента
