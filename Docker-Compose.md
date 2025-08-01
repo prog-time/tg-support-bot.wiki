@@ -55,9 +55,11 @@ mkdir yourdomain.com
 ```
 Загрузите файлы проекта на свой сервер:
 ```
-cd yourdomain.com git clone https://github.com/prog-time/tg-support-bot.git .
+cd yourdomain.com
 ```
-
+```
+git clone https://github.com/prog-time/tg-support-bot.git .
+```
 Обратите внимание на точку в конце команды git clone, чтобы избежать лишней вложенной структуры папок.
 
 #### Создание файла .env
