@@ -136,9 +136,24 @@ composer update
 php artisan migrate
 ```
 
-Привяжите домен к боту:
+#### Привяжите домен к боту
+Для этого вам необходимо собрать ссылку для привязки хука:
 ```
-php artisan telegram:set-webhook
+https://api.telegram.org/bot{{TELEGRAM_ТОКЕН}}/setWebhook?url=https://{ДОМЕН}/api/telegram/bot&max_connections=45&drop_pending_updates=true&secret_token={{СЕКРЕТНЫЙ_КЛЮЧ_ИЗ_ENV}}
+```
+
+Подставьте свои данные: 
+- токен, 
+- домен в ссылке на обработчик
+- секретный ключ из env
+
+Если вы сделает всё правильно, то вы получите вот такой ответ от Telegram API:
+```
+{
+    "ok": true,
+    "result": true,
+    "description": "Webhook was set"
+}
 ```
 
 #### Тестирование работоспособности
