@@ -88,30 +88,9 @@ sudo certbot certonly --standalone -d yourdomain.com
 
 #### Конфигурирование Nginx в Docker
 Отредактируйте файл конфигурации Nginx docker/nginx/default.conf:
+- укажите свой домен
+- проверьте пути к созданным SSL сертификатам
 
-Пример конфигурации:
-```
-server {
-    listen 443 ssl;
-    server_name {ваш домен};
-
-    ssl_certificate /etc/letsencrypt/live/{ваш домен}/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/{ваш домен}/privkey.pem;
-
-    root /var/www/public;
-    index index.php index.html;
-
-    location / {
-        try_files $uri $uri/ /index.php?$query_string;
-    }
-
-    location ~ \.php$ {
-        fastcgi_pass app:9000;
-        include fastcgi_params;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-    }
-}
-```
 #### Сборка и запуск контейнера Docker
 Собираем приложение:
 ```
