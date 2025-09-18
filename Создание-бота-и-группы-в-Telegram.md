@@ -1,5 +1,3 @@
-# 🤖 Создание бота и группы в Telegram
-
 ### Создайте бота
 * В Telegram найдите пользователя [@BotFather](https://t.me/BotFather).
 * Отправьте команду **/newbot**
