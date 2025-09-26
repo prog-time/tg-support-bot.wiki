@@ -29,3 +29,9 @@ OPENAI_TEMPERATURE=0.7
 * **OPENAI_MAX_TOKENS** — максимальное число токенов в ответе.
 * **OPENAI_TEMPERATURE** — уровень креативности (0 = строгие ответы, 1 = креативные).
 
+## Включение AI-помощника
+Для включения AI, необходимо указать параметры в **.env**
+```
+AI_ENABLED=true
+AI_DEFAULT_PROVIDER=openai
+```
