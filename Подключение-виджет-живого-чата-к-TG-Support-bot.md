@@ -28,7 +28,7 @@ docker compose exec app bash
 
 Для работы живого чата вам необходимо сгенерировать API ключ
 ```
-php artisan app:generate-token live_chat http://{домен вашего бота}:3001/push-message
+php artisan app:generate-token live_chat http://{domain}:3001/push-message
 ```
 После запуска команды в консоли появится API ключ, а в БД добавился источник (live_chat).
 
