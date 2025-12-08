@@ -1,10 +1,5 @@
 Эта инструкция описывает, как настроить DeepSeek для работы с TG Support Bot.
 
-## Оплата аккаунта DeepSeek
-Для оплаты аккаунта DeepSeek вы можете использовать зарубежные карты или Telegram бот [WantToPayBot](https://t.me/WantToPayBot?start=w17851188--SSXZB) для создания виртуальной карты.
-
-<img width="727" height="442" alt="image" src="https://github.com/user-attachments/assets/8d02f73c-5238-42bc-a736-4d4798e896e0" />
-
 ## Получение API-ключа DeepSeek
 1. Перейдите в [DeepSeek API](https://platform.deepseek.com/) (нужна регистрация).
 2. Сгенерируйте новый Client Secret.
