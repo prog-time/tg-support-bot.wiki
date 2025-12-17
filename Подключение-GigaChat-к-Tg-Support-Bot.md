@@ -4,7 +4,7 @@
 
 Для подключения GigaChat API, вам необходимо перейти в личный кабинет, в раздел "Настройка API". Здесь вам необходимо скопировать ключи доступа, которые в дальнейшем нужно будет записать в .env.
 
-<img width="1357" height="535" alt="image" src="https://github.com/user-attachments/assets/4fbc38ce-e610-4536-bd68-74b4dbcebe11" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/4fbc38ce-e610-4536-bd68-74b4dbcebe11" />
 
 Вот все параметры которые нужны для подключение AI помощника через GigaChat:
 ```
