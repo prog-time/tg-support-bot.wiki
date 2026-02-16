@@ -34,8 +34,8 @@ php artisan app:generate-token live_chat https://node.{domain}/push-message
 
 ## Указание параметров для живого чата в .env
 
-API_TOKEN - токен API сгенерированный для живого чата
-ALLOWED_ORIGINS - домены на которые был размещён живой чат (пример значения "https://example.com,https://admin.example.com")
+- **API_TOKEN** - токен API сгенерированный для живого чата
+- **ALLOWED_ORIGINS** - домены на которые был размещён живой чат (пример значения "https://example.com,https://admin.example.com")
 
 Также необходимо указать **VITE_APP_NAME**="${APP_NAME}"
 
