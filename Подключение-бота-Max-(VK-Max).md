@@ -8,10 +8,17 @@ Max — мессенджер экосистемы VK/Mail.ru. Модуль `app/
 
 ## 1. Создание бота в Max
 
-1. Откройте мессенджер Max (web: [max.ru](https://max.ru) или мобильное приложение)
-2. Найдите бота **@metabot** (официальный BotFather для Max)
-3. Отправьте `/newbot` и следуйте инструкциям
-4. После создания бота, скопируйте полученный **токен** — он понадобится для `MAX_TOKEN`
+1. Перейдите на платформу и авторизуйтесь https://business.max.ru/
+
+<img width="800px" height="fit-content" alt="image" src="https://github.com/user-attachments/assets/8787bfac-ff55-45fd-ae4c-ce5063ceab44" />
+
+2. Заолните форму для создания нового бота в MAX
+
+<img width="800px" height="fit-content" alt="image" src="https://github.com/user-attachments/assets/ac9fe345-bb21-4fe7-8f57-bf8ee06c8d83" />
+
+3. После создания бота, скопируйте полученный **токен** — он понадобится для `MAX_TOKEN`
+
+<img width="800px" height="fit-content" alt="image" src="https://github.com/user-attachments/assets/97fa774d-14ed-4db4-9e3e-7b9692bc3a79" />
 
 ---
 
