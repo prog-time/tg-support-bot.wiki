@@ -50,11 +50,10 @@ Max не имеет веб-интерфейса для регистрации в
 
 ```bash
 curl -X POST "https://platform-api.max.ru/subscriptions" \
-  -H "Authorization: Bearer ВАШ_MAX_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{
     "url": "https://ВАШ_ДОМЕН/api/max/bot",
-    "update_types": ["message_created"],
+    "update_types": ["message_created", "bot_started"],
     "secret": "ВАШ_MAX_SECRET_KEY"
   }'
 ```
