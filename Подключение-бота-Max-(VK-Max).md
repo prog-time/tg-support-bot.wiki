@@ -63,26 +63,7 @@ curl -X POST "https://platform-api.max.ru/subscriptions" \
 { "success": true }
 ```
 
-### 3.2. Через Artisan Tinker
-
-```bash
-docker exec -it pet php artisan tinker
-```
-
-```php
-use MaxBotApi\Config;
-use MaxBotApi\MaxClient;
-
-$client = new MaxClient(new Config(config('traffic_source.settings.max.token')));
-$result = $client->subscriptions->subscribe(
-    url: config('app.url') . '/api/max/bot',
-    updateTypes: ['message_created'],
-    secret: config('traffic_source.settings.max.secret_key'),
-);
-echo $result ? 'OK' : 'FAILED';
-```
-
-### 3.3. Допустимые порты для вебхука
+### 3.2. Допустимые порты для вебхука
 
 Max принимает вебхуки только на следующих портах:
 
